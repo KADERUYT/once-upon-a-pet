@@ -1,0 +1,111 @@
+Themes and Extracts: Articles 1–5
+
+Research question: To what extent does employee motivation (a) influence job performance (b) among employees working in the fitness and health industry in Casablanca, Morocco (c)?
+
+-   a = Employee motivation
+-   b = Job performance
+-   c = Fitness and health industry employees (Casablanca, Morocco)
+
+------------------------------------------------------------------------
+
+Article 1: İnce et al. (2026), sports organisations, Türkiye
+
+(a) Employee motivation
+
+-   “Authentic leadership is positively associated with work engagement (β = 0.516; p < 0.001).”
+-   “The trusting environment and supportive communication provided by authentic leaders are associated with higher employee motivation and linked to better performance outcomes.”
+
+(b) Job performance
+
+-   “Work engagement is also positively associated with contextual performance (β = 0.393; p < 0.001).”
+-   “Authentic leadership is positively associated with contextual performance via higher employee engagement in the sports sector.”
+
+(c) Fitness and health industry
+
+-   “Particularly in the sports sector, cooperation among employees and the display of extra-role behaviors are critical to the quality of sports services.”
+-   “High levels of job stress and pressure experienced by employees in sports organizations may negatively affect their overall level of work engagement.”
+
+------------------------------------------------------------------------
+
+Article 2: Salazar-Altamirano et al. (2024), fitness club franchises, Mexico
+
+(a) Employee motivation
+
+-   “The research highlights that internal communication is the primary factor influencing job satisfaction, followed by interpersonal relationships and organisational climate.”
+-   “Other studies indicate rising dissatisfaction among fitness professionals due to a lack of recognition, autonomy, and task overload.” (the authors citing earlier studies)
+
+(b) Job performance
+
+-   “These findings imply that enhancing internal communication and fostering healthy interpersonal relationships can significantly improve employee well-being and job performance.”
+-   “Satisfied employees are more productive, committed, and loyal to the company.” (the authors citing earlier studies)
+
+(c) Fitness and health industry
+
+-   “The success of fitness club franchises in Mexico relies on several critical factors, including advanced technology, high-quality facilities, and, crucially, highly trained and satisfied human talent.”
+-   “In the context of fitness club franchises in Mexico, it is essential to consider industry-specific factors, such as the constant demand for specialised services and the importance of maintaining a healthy and motivating work environment.”
+
+------------------------------------------------------------------------
+
+Article 3: Liu, Mi & Gao (2023), fitness centres, China
+
+(a) Employee motivation
+
+-   “When the employees of the fitness centers feel the organizational support and social recognition, they will be encouraged and inspired, so they can obtain greater work motivation and work actively.”
+-   “People with high self-efficacy are driven by their sense of self and often choose to take on more complex or challenging tasks.”
+
+(b) Job performance
+
+-   “Self-efficacy acts as a mediator between servant leadership and employee service quality, with servant leadership having a positive, substantial impact on both.”
+-   “Servant leadership values employees’ personal development, respects their opinions and values, and provides them with assistance and resources to make them feel warm, reduce their occupational stress and negative emotions, and improve their work performance and service quality.”
+
+(c) Fitness and health industry
+
+-   “Cross-sectional data came from 771 employees of fitness center.”
+-   “Fitness centers place a high value on the level of employee service.”
+
+------------------------------------------------------------------------
+
+Article 4: Tapşın, Tapşın & Çakmak (2026), private sports facilities, Türkiye
+
+(a) Employee motivation
+
+-   “Job-related emotional exhaustion was positively correlated with quiet quitting (r = 0.474, p < 0.001).”
+-   “Part-time employees reported higher job-related emotional exhaustion, and full-time employees reported higher career decision regret.”
+
+(b) Job performance
+
+-   “Quiet quitting denotes a deliberate restriction of effort to formally required tasks.” (background section)
+-   “Among private sports facility employees, job-related emotional exhaustion was positively associated with quiet quitting, and career decision regret showed partial and modest statistical mediation of this association.”
+-   “Considering the human-centered nature of private sports facilities, quiet quitting may create organizational problems.”
+
+(c) Fitness and health industry
+
+-   “Administrative staff, fitness trainers, personal trainers, Pilates instructors, and yoga instructors aged 19 and over working in private sports facilities in four districts of Sakarya and Kocaeli, Türkiye, were recruited by convenience sampling.”
+-   “Fitness trainers, personal trainers, and Pilates and yoga instructors work in continuous face-to-face contact with members and perform instructional emotional labour, as they are expected to motivate members throughout each session.” (background section)
+
+------------------------------------------------------------------------
+
+Article 5: Li et al. (2026), commercial fitness clubs, China
+
+(a) Employee motivation
+
+-   “Self-efficacy may be an important psychological resource associated with lower burnout and weaker turnover intention among PTs.”
+-   “PTs with stronger self-efficacy may be better able to manage demanding work situations, regulate negative emotions, and maintain a sense of professional competence.”
+
+(b) Job performance
+
+-   “Correlation analyses showed that self-efficacy was negatively associated with job burnout and turnover intention, whereas job burnout was positively associated with turnover intention.”
+-   “Strategies aimed at strengthening PTs’ self-efficacy, preventing emotional exhaustion, and reducing burnout may help improve staff retention in commercial fitness clubs.”
+
+(c) Fitness and health industry
+
+-   “A cross-sectional survey was conducted among 565 fitness-club employees who were actively providing personal-training services.”
+-   “Burnout represents a meaningful occupational risk among fitness professionals.”
+
+------------------------------------------------------------------------
+
+Notes
+
+-   All quotes are copied word for word. Use quotation marks and a citation, or paraphrase them.
+-   None of these five articles is set in Morocco. Use articles 7 and 8 for the Casablanca part of theme c.
+-   Article 4 is correlational: it shows a link, not cause and effect.
